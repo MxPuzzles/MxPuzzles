@@ -27,10 +27,6 @@ $${\color{#9BA487}You\ call\ WPNZ\ a\ 'groomer'\ (don't\ be\ throwing\ a\ seriou
 ![](https://files.catbox.moe/s46xu8.png)
 
 <p align="center"><img width="470" src="https://files.catbox.moe/dp61kc.png" alt="mrpuzzles2" align="left" width="100" /></p> 
-
-<div align="center">        
-    
-[pt-everypony](https://github.com/pt-everypony)
  　
 <table border="0" align="center" style="margin-bottom 20" style="margin-right 2">
     <tr align="center"></tr>
