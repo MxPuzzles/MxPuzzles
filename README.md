@@ -33,7 +33,7 @@ $${\color{#9BA487}You\ call\ WPNZ\ a\ 'groomer'\ (don't\ be\ throwing\ a\ seriou
     <tr align="center"></tr>
       <th>
         <a href="https://pronouns.cc/@GunsNPuzzles">Pronouns</a>　
-        <a href="https://appleyummie.atabook.org/">Atabook</a>　
+        <a href="https://appleyummie.atabook.org/">Atabook</a>
       </th>
     </table>
   <table align="center">
